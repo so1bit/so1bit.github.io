@@ -6,27 +6,38 @@
 <title>Shobhit Singh</title>
 <style>
   :root {
-    --bg: #FAF9F6;
+    --bg: #EFEBE2;
     --muted: #555;
     --rule: #e0ded8;
     --link: #2b5aa0;
   }
   * { box-sizing: border-box; }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.6;
     color: #333;
     background: var(--bg);
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 0 20px 60px;
+    margin: 0;
     font-size: 16px;
   }
   a { color: var(--link); text-decoration: none; }
   a:hover { text-decoration: underline; }
 
-  nav { padding: 40px 0 0; margin-bottom: 34px; font-size: 0.95rem; }
-  nav a { color: #333; margin-right: 18px; }
+  .site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 57px;
+    padding: 0 18px;
+    border-bottom: 1px solid #ddd;
+    font-size: 15px;
+    background: var(--bg);
+  }
+  .site-header .brand { font-weight: 600; color: #111; }
+  .site-header nav a { color: #222; margin-left: 24px; }
+  .site-header a:hover { text-decoration: none; opacity: 0.7; }
+
+  .wrap { max-width: 800px; margin: 0 auto; padding: 40px 20px 60px; }
 
   h1 { font-size: 2rem; margin: 0 0 20px; font-weight: 600; }
 
@@ -44,7 +55,7 @@
     color: #999; font-size: 0.8rem; padding: 10px;
   }
 
-  h2 { font-size: 1.25rem; font-weight: 600; border-bottom: 1px solid var(--rule); padding-bottom: 6px; margin: 40px 0 16px; }
+  h2 { font-size: 1.25rem; font-weight: 600; text-transform: uppercase; border-bottom: 1px solid var(--rule); padding-bottom: 6px; margin: 40px 0 16px; }
   p { margin: 0 0 16px; }
 
   .entry { margin-bottom: 24px; }
@@ -72,12 +83,17 @@
 </head>
 <body>
 
-  <nav>
-    <a href="index.html">Shobhit Singh</a>
-    <a href="#experience">Experience</a>
-    <a href="#publications">Publications</a>
-    <a href="#projects">Projects</a>
-  </nav>
+  <header class="site-header">
+    <a class="brand" href="index.html">Shobhit Singh</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
 
   <h1>Shobhit Singh</h1>
 
@@ -87,18 +103,18 @@
         I am a Software Engineer at the <b>University of Florida Artificial Intelligence and Informatics Research Institute (AIIRI)</b>,
         where I work on LLM-based institutional research tools and the interface design of AI-driven budgeting systems.
         Previously, I was a research assistant in the <b>SoundPAD Lab</b>, the spatial audio lab within the
-        <b>Human-Centered Computing (HCC)</b> Institute at the University of Florida, working on spatial audio
+        <b>Human-Centered Computing (HCC)</b> program at the University of Florida, working on spatial audio
         and human-computer interaction. My work focuses on how people perceive and engage with AI systems.
       </p>
       <p>
-        I hold a <b>Master of Science in Computer Science</b> from the University of Florida
-        <b>Herbert Wertheim College of Engineering</b> and a <b>Bachelor of Science in Computer Science</b> from
+        I hold a <b>Master of Science in Computer Science from the University of Florida</b> and a <b>Bachelor of Science in Computer Science</b> from
         <b>Bennett University</b>.
       </p>
       <div class="links">
         <a href="mailto:shobhitsingh@ufl.edu">Email</a><span class="sep">/</span>
         <a href="https://github.com/so1bit">GitHub</a><span class="sep">/</span>
         <a href="https://www.linkedin.com/in/sh0bhit/">LinkedIn</a><span class="sep">/</span>
+        <a href="https://scholar.google.com/citations?user=hQzMgNwAAAAJ&amp;hl=en">Google Scholar</a><span class="sep">/</span>
         <a href="resume.pdf">CV (PDF)</a>
       </div>
     </div>
@@ -109,9 +125,11 @@
 
   <h2>Research Interests</h2>
   <p>
-    Human-computer interaction, with a focus on how people perceive, trust, and interact with AI-driven systems;
-    <b>spatial audio</b>, presence, and cybersickness in VR; LLM-based research tools; and accessible, human-centered
-    interface design.
+    My primary research interest is the intersection of <b>Human-Computer Interaction</b>, <b>Human-AI Interaction</b>
+    and <b>Spatial Audio</b>. My past work has focused on how people perceive, trust, and interact with AI-driven
+    systems, from a systematic review of the factors behind AI acceptance in education and a scoping review of spatial
+    audio interaction, to human-centered interface design for LLM-based research tools, and most recently, proposed work
+    on how spatial audio placement precision affects cybersickness in VR.
   </p>
 
   <h2 id="experience">Experience</h2>
@@ -129,7 +147,7 @@
       <li>Designed the Figma interface for MyInvestigator, a dashboard where Principal Investigators track award balances,
         monthly spending by project, team allocation, burn rate, projected runway and pending proposals. Currently designing
         its Workday-integrated redesign. <a href="https://myinvestigator.figma.site/">[design]</a></li>
-      <li>Co-authored the IntelliGator system demonstration paper.</li>
+      <li>Co-authored the IntelliGator system demonstration paper for NAACL 2027.</li>
     </ul>
   </div>
 
@@ -254,6 +272,8 @@
   </dl>
 
   <footer>&copy; 2026 Shobhit Singh.</footer>
+
+  </main>
 
 </body>
 </html>
